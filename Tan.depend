@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1779244426 source:e:\Èí¼þ¹¤³Ì\3.1\tan\main.cpp
+	<stdio.h>
+	<time.h>
+	<windows.h>
+	<stdlib.h>
+	<string.h>
+	<stdbool.h>
+	<conio.h>
+
